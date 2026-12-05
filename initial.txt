@@ -1,5 +1,2 @@
-<<<<<<< HEAD
 This is my First Git assignment
-=======
-This is my first Git file 
->>>>>>> 1909fe6 (Initial commit)
+This is my first Git file
