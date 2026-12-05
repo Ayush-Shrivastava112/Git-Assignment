@@ -1,1 +1,2 @@
 This is my first reset exp
+Second line for mixed reset 
